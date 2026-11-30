@@ -107,7 +107,7 @@ This version was scanned with SkillSpector, its critical and high alerts were re
 
 ## Rights
 
-The instructions, scripts and documents written by Marsad Labs are all rights reserved (see `LICENSE`). Parts from other projects keep their own licenses. Details are in `NOTICE.md`.
+What Marsad Labs wrote is free to install and use, including for client work, but not to copy, republish, change or present as your own (see `LICENSE`). Parts from other projects keep their own licenses. Details are in `NOTICE.md`.
 
 ---
 

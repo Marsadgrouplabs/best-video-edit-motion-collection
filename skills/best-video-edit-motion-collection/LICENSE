@@ -1,24 +1,38 @@
-Copyright (c) 2026 Marsad Labs. All rights reserved, except as stated below.
+Marsad Labs Skill Licence: free to use, no copying or changes (scoped to what Marsad Labs wrote)
+Copyright (c) 2026 Marsad Labs. All rights reserved except as granted below.
 
-What belongs to Marsad Labs: the instructions, scripts and documents written by Marsad Labs in this repository
-(for example SKILL.md, COMPONENTS.md, components.json, the installers, the build script, the README files and the
-guides under extras/) (the "Work"). No licence is granted for the Work. Without prior written permission from
-Marsad Labs you may not use, copy, modify, merge, publish, distribute, sublicense, sell or create derivative works
-of the Work, in whole or in part, for any purpose.
+Scope. This licence covers only what Marsad Labs wrote in this repository: the instructions, scripts and documents
+such as SKILL.md, COMPONENTS.md, components.json, the installers, the build script, the README files and the guides
+under extras/ (the "Work"). Material from other authors is listed in NOTICE.md and stays under its own licence. A
+folder with its own licence file (for example engine-egy/LICENSE, the LICENSE inside each folder under styles/,
+extras/sfx/earshot/LICENSE) is under that licence. The onetake style is free for non-commercial use only.
 
-What does not belong to Marsad Labs: material from other authors. It is listed in NOTICE.md and stays under its own
-licence. A folder that contains its own licence file (for example engine-egy/LICENSE, the LICENSE inside each folder
-under styles/, extras/sfx/earshot/LICENSE) is under that licence, and its authors' rights are not affected by this
-file. The onetake style is free for non-commercial use only.
+1. What you may do. Marsad Labs grants you a free, non-exclusive, non-transferable licence to install and use the Work
+as it is provided, for any purpose, including commercial work for your own business and your clients, on your own
+computers and accounts. Installing the Work with the provided installers or zip is use. You may configure it with
+your own settings and files (for example brand files, site lists or API keys); that is not a change to the Work.
+What you create with the Work (videos, pages, posts, files) belongs to you.
 
-You may read the files in this repository. The terms of GitHub's Terms of Service for public
-repositories (such as viewing and forking inside GitHub) are not affected, but they give you no other right to the Work.
+2. What you may not do, without written permission from Marsad Labs:
+   a. copy, publish, upload, host, sell, rent, share or redistribute the Work or any part of it (share the link to the
+      original repository instead);
+   b. modify or translate the Work, make derivative works from it, or share any changed version of it;
+   c. remove or change the copyright notice, this licence, the credits, or the name Marsad Labs;
+   d. present the Work, or any part of it, as your own or under another name.
+   You may keep one backup copy for your own use.
 
-To ask for permission, contact Marsad Labs through https://labs.marsadgroup.co
+3. Other authors. Material from other authors, if any, stays under its own licence and is named in NOTICE.md or in the
+   file itself. This licence does not change those licences.
 
-THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. Marsad Labs is not liable for any claim or damage
-arising from its use.
+4. Permission. To ask for permission or for a different licence, contact Marsad Labs through
+   https://labs.marsadgroup.co
+
+5. Ending. If you break these terms, this licence ends. You must then stop using the Work and delete your copies.
+
+6. No warranty. THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. Marsad Labs is not liable for any claim or
+   damage arising from its use.
 
 ---
-ملخص بالعربي: كل الحقوق محفوظة لـ Marsad Labs. ممنوع الاستخدام أو النسخ أو النشر أو التعديل من غير إذن كتابي.
-للتواصل: https://labs.marsadgroup.co (النص الإنجليزي هو المرجع).
+ملخص بالعربي: التسطيب والاستخدام ببلاش، حتى في شغل العملاء، والشغل اللي بتطلّعه بيفضل بتاعك. ممنوع نسخ السكيل أو
+نشرها أو بيعها أو تعديلها أو نسبها لنفسك أو شيل اسم Marsad Labs منها. للاستثناءات: https://labs.marsadgroup.co
+(النص الإنجليزي هو المرجع).
