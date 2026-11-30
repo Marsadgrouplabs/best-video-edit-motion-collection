@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.0.1
+
+- Added a `LICENSE` file, in the repository and inside the skill folder so it travels with the zip. It covers what Marsad Labs wrote; other authors' parts keep their licenses.
+- Credit for DeepFilterNet (used by `local_enhance.py`) added to `NOTICE.md`.
+
 ## v2.0.0
 
 First public release of **Best Video Edit & Motion Collection**.

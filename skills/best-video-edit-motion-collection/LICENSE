@@ -1,0 +1,24 @@
+Copyright (c) 2026 Marsad Labs. All rights reserved, except as stated below.
+
+What belongs to Marsad Labs: the instructions, scripts and documents written by Marsad Labs in this repository
+(for example SKILL.md, COMPONENTS.md, components.json, the installers, the build script, the README files and the
+guides under extras/) (the "Work"). No licence is granted for the Work. Without prior written permission from
+Marsad Labs you may not use, copy, modify, merge, publish, distribute, sublicense, sell or create derivative works
+of the Work, in whole or in part, for any purpose.
+
+What does not belong to Marsad Labs: material from other authors. It is listed in NOTICE.md and stays under its own
+licence. A folder that contains its own licence file (for example engine-egy/LICENSE, the LICENSE inside each folder
+under styles/, extras/sfx/earshot/LICENSE) is under that licence, and its authors' rights are not affected by this
+file. The onetake style is free for non-commercial use only.
+
+You may read the files in this repository. The terms of GitHub's Terms of Service for public
+repositories (such as viewing and forking inside GitHub) are not affected, but they give you no other right to the Work.
+
+To ask for permission, contact Marsad Labs through https://labs.marsadgroup.co
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. Marsad Labs is not liable for any claim or damage
+arising from its use.
+
+---
+ملخص بالعربي: كل الحقوق محفوظة لـ Marsad Labs. ممنوع الاستخدام أو النسخ أو النشر أو التعديل من غير إذن كتابي.
+للتواصل: https://labs.marsadgroup.co (النص الإنجليزي هو المرجع).

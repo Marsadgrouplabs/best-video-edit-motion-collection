@@ -107,7 +107,7 @@ This version was scanned with SkillSpector, its critical and high alerts were re
 
 ## Rights
 
-This skill includes parts from other projects, and each part keeps its own license. Details are in `NOTICE.md`.
+The instructions, scripts and documents written by Marsad Labs are all rights reserved (see `LICENSE`). Parts from other projects keep their own licenses. Details are in `NOTICE.md`.
 
 ---
 

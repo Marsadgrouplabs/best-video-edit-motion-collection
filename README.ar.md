@@ -107,7 +107,7 @@ bash install.sh claude all      # or: recommended, or IDs like engine-a,sfx-kit
 
 ## الحقوق
 
-الـ skill فيها أجزاء من مشاريع تانية، كل جزء محتفظ برخصته. التفاصيل في `NOTICE.md`.
+التعليمات والسكربتات والمستندات اللي كتبها Marsad Labs كل حقوقها محفوظة (شوف `LICENSE`). والأجزاء من مشاريع تانية محتفظة برخصها. التفاصيل في `NOTICE.md`.
 
 ---
 
