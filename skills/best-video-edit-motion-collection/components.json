@@ -110,6 +110,16 @@
       "recommended": false
     },
     {
+      "id": "captions-creative",
+      "group": "captions",
+      "paths": [
+        "extras/reel-captions"
+      ],
+      "size": "1.5 MB (+ 15 MB matting model on first run)",
+      "recommended": true,
+      "warning": "Arabic on Windows downloads a small FriBiDi library"
+    },
+    {
       "id": "dub",
       "group": "voice",
       "paths": [

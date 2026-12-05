@@ -2,7 +2,7 @@
 
 <p align="center"><img src=".github/assets/banner.svg" width="100%" alt="Best Video Edit &amp; Motion Collection: Edit videos without losing your hair"></p>
 
-> **Edit videos without losing your hair.** An always-updated collection of the best AI video editing and motion tools and skills, in one skill. It removes silences, turns talking videos into 9:16 reels, adds word-synced captions in any language, and layers in motion graphics and B-roll. Inside: a full editing engine, 5 motion styles, real sound effects placed on the exact frame, and dubbing into another language or dialect in the speaker's own voice. Every bundled part keeps its author's credit. It follows your Reference folder and Brand file when they exist. *(Formerly Marwan Video Edit.)*
+> **Edit videos without losing your hair.** An always-updated collection of the best AI video editing and motion tools and skills, in one skill. It removes silences, turns talking videos into 9:16 reels, adds word-synced captions in any language, and layers in motion graphics and B-roll. Inside: a full editing engine, 5 motion styles, real sound effects placed on the exact frame, creative captions that wrap around and stand behind the speaker, and dubbing into another language or dialect in the speaker's own voice. Every bundled part keeps its author's credit. It follows your Reference folder and Brand file when they exist. *(Formerly Marwan Video Edit.)*
 
 ## How it works
 
@@ -26,6 +26,7 @@ The collection bundles other skills and tools. When you ask Claude Code to insta
 | Engine | Full editor for any language: silences, reels, captions, montage, podcast, touch studio |
 | Motion styles | HyperFrames · onetake (non-commercial) · Collage B-roll (paid key) · Clawd cartoon · Lemo-Opuscar (43 looks) |
 | Sound | CC0 sound kit · Openverse search · real-sfx (Clipwing) · earshot (Leon Lin) |
+| Captions | Creative Arabic and English reel captions around and behind the speaker: neon, glass, calligraphy, words on the wall (by Dr. Nardeen Saleeb) |
 | Voice | Language and dialect dubbing in the speaker's voice (ElevenLabs, paid) |
 
 New tools and workflows are added as new parts over time, each credited to its author in `NOTICE.md`.
@@ -90,6 +91,7 @@ Assembled and developed by **[Marsad Labs](https://labs.marsadgroup.co)**. It in
 | **Where does the video go?** | Editing runs on your computer. If you ask for generated scenes or images, that request goes to the service you chose, such as fal.ai or Google. |
 | **Does it need API keys?** | Not for regular editing. Generation keys are optional and stay with you. |
 | **Sound effects** | Openverse searches send only the search words. Sounds keep their creator's licence, listed in `CREDITS.md`. |
+| **Creative captions** | The speaker cut-out runs on your computer. On first use it downloads the matting model from its official GitHub release, and on Windows a small FriBiDi library for Arabic from MSYS2; both are checked by SHA-256 before use. |
 | **Dubbing** | Voice cloning and lip sync run on your own ElevenLabs account. Clone only your own voice or one you have permission for. |
 | **Heads-up** | The editing studio opens a link on your local network while it runs, so close it when you finish. The sound listening page stays on your computer only. |
 

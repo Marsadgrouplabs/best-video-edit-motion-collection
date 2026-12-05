@@ -7,3 +7,7 @@ node_modules/
 sites.txt
 .DS_Store
 Thumbs.db
+
+# reel-captions first-run downloads
+skills/best-video-edit-motion-collection/extras/reel-captions/models/
+skills/best-video-edit-motion-collection/extras/reel-captions/bin/

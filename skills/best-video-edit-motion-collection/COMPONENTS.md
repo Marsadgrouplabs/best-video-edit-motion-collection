@@ -22,10 +22,11 @@ the sound-effects guide). Small, and every other part relies on it.
 | `sfx-openverse` | Openverse search | Finds and downloads real free sounds, writes `CREDITS.md` | Whooshes, impacts, crowds… free and legal, no key | 8 KB | Python, internet | Marsad Labs script · MIT; idea by @moatassem.ai; each sound keeps its own licence |
 | `sfx-real` | real-sfx | Finds the moments, places sounds on the exact frame, sets levels, rates the mix | Full sound design for motion and ads | 1.2 MB | Python, ffmpeg (optional extras ask first) | Clipwing · MIT, uisfx sounds CC0 |
 | `sfx-earshot` | earshot + real-sound | MCP server that makes a sound from a description, plus a licensed-sound design workflow | When no library has the sound you need | 0.5 MB + optional 1.1 GB models | Python venv, MCP setup | Leon Lin · MIT |
+| `captions-creative` | Creative reel captions (`extras/reel-captions/`) | Arabic and English captions that wrap around the head, stand behind it, neon, liquid glass, words on the wall, word boxes, UI chips | Trending-reel look that makes people stop scrolling | 1.5 MB + 15 MB matting model on first run | Python (onnxruntime, opencv, pillow), ffmpeg; Arabic on Windows downloads a 150 KB FriBiDi library (asks first) | Dr. Nardeen Saleeb, arabic-reel-captions · no licence declared, credit required; fonts OFL; matting model GPL-3.0 |
 | `dub` | Dialect / language dub | The video speaks another language or dialect in the speaker's own voice, with lip sync | Reach new audiences without re-filming | 8 KB | ⚠️ paid ElevenLabs plan, the voice owner's consent | Workflow after Aly Elazab · our own words |
 
 **Recommended set** (`recommended: true` in `components.json`): the engine, HyperFrames, Clawd, Lemo, the sound kit,
-Openverse, real-sfx and dub. Ask before onetake (non-commercial), collage (paid key) and earshot (larger setup).
+Openverse, real-sfx, dub and creative captions. Ask before onetake (non-commercial), collage (paid key) and earshot (larger setup).
 
 ## Install flow (for Claude)
 When the user asks to install, set up, update or add this collection:

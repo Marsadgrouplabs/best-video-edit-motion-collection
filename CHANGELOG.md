@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.1.0
+
+- New part **creative reel captions** (`captions-creative`, `extras/reel-captions/`), by Dr. Nardeen Saleeb (@dr.nardeen_medicalmarketing): Arabic and English captions that bend around the head, a big calligraphy word behind the head, neon, liquid glass, words painted on the wall, word boxes, UI chips and a frame counter.
+- Added on top of the original: English support, Windows support (UTF-8 files, `python`, `setup_windows.py` for Arabic letter joining), and SHA-256 checks on the two first-run downloads (matting model, FriBiDi). Neither is bundled in the repo.
+
 ## v2.0.2
 
 - Changed the `LICENSE`: the skill is free to install and use, including for client work. Copying, republishing, changing it or presenting it as your own needs written permission.
