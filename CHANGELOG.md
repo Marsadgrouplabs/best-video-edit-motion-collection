@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.2.0
+
+- New part **dental video styles** (`video-types-dental`, `extras/video-types/`): a catalog of 10 dental reel styles (S1-S10). Each style has an Instagram example link, what an AI tool makes and what is made in the edit, plus a chooser by inputs and by treatment, mixes of styles, and an example answer.
+- The treatment-journey reel (`dental-treatment-journey/JOURNEY.md`): real before/after plus AI-illustrated steps, with a renderer, QA script and two modes (real case, example illustration).
+- 15 notes on studied reels (R1-R15): ideas and structure only, each credited to its source account in `NOTICE.md`.
+- The photo-alignment step (`dental-styles/ALIGNMENT.md`): landmarks, incisal-plane tilt, light match on skin only, and a printed report.
+- Written by Marsad Group with Claude and Codex.
+
 ## v2.1.0
 
 - New part **creative reel captions** (`captions-creative`, `extras/reel-captions/`), by Dr. Nardeen Saleeb (@dr.nardeen_medicalmarketing): Arabic and English captions that bend around the head, a big calligraphy word behind the head, neon, liquid glass, words painted on the wall, word boxes, UI chips and a frame counter.

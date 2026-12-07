@@ -128,6 +128,15 @@
       "size": "8 KB",
       "recommended": true,
       "warning": "needs a paid ElevenLabs plan"
+    },
+    {
+      "id": "video-types-dental",
+      "group": "video types",
+      "paths": [
+        "extras/video-types"
+      ],
+      "size": "0.2 MB",
+      "recommended": true
     }
   ]
 }

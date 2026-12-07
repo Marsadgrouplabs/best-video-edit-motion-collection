@@ -1,0 +1,65 @@
+{
+  "bpm": 85.05,
+  "music": "assets/music.mp3",
+  "music_offset": 0.36,
+  "output": "Clinic_Journey_B_9x16.mp4",
+  "segments": [
+    {
+      "type": "clip",
+      "src": "R1",
+      "file": "clips/R1.mp4",
+      "beats": 4,
+      "speed": "fit",
+      "chip": "STEP 1",
+      "title": "Remove the decay",
+      "subtitle": "Tooth by tooth"
+    },
+    {
+      "type": "clip",
+      "src": "R2",
+      "file": "clips/R2.mp4",
+      "beats": 4,
+      "speed": "fit",
+      "trans": "dissolve",
+      "chip": "STEP 2",
+      "title": "3D scan",
+      "subtitle": "No messy impressions"
+    },
+    {
+      "type": "clip",
+      "src": "R3",
+      "file": "clips/R3.mp4",
+      "beats": 6,
+      "speed": "fit",
+      "trans": "zoom",
+      "chip": "STEP 3",
+      "title": "Design the crowns",
+      "subtitle": "Shaped digitally"
+    },
+    {
+      "type": "compare_wipe",
+      "src": [
+        "frames/before.png",
+        "frames/after.png"
+      ],
+      "beats": 4,
+      "trans": "flash",
+      "label": "BEFORE / AFTER"
+    },
+    {
+      "type": "triptych",
+      "src": [
+        "fixed/before.png",
+        "fixed/prepared.png",
+        "fixed/after.png"
+      ],
+      "beats": 6,
+      "trans": "dissolve"
+    },
+    {
+      "type": "end_card",
+      "beats": 6,
+      "trans": "dissolve"
+    }
+  ]
+}

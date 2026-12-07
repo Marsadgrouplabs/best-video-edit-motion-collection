@@ -1,0 +1,49 @@
+{
+  "name": "Clinic name",
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "colors": {
+    "teal": "#2BA39A",
+    "teal_dark": "#077770",
+    "teal_light": "#3BAEA3",
+    "white": "#FFFFFF",
+    "text_shadow": "#00000099",
+    "neon_before": "#FF3C3C",
+    "neon_after": "#3C96FF",
+    "neon_during": "#FFB428"
+  },
+  "fonts": {
+    "title": "C:/Windows/Fonts/segoeuib.ttf",
+    "body": "C:/Windows/Fonts/segoeui.ttf"
+  },
+  "logo_white": "assets/logo_white.png",
+  "language": "en",
+  "cta_heading": "Book your visit today",
+  "photos_heading": "Real patient photos",
+  "cta_rows": [
+    {
+      "kind": "phone",
+      "value": "(000) 000-0000",
+      "size": 46,
+      "top": 920,
+      "height": 112
+    },
+    {
+      "kind": "pin",
+      "value": "Street address,|City, ST 00000",
+      "size": 40,
+      "top": 1056,
+      "height": 150
+    },
+    {
+      "kind": "globe",
+      "value": "example.com",
+      "size": 46,
+      "top": 1230,
+      "height": 112
+    }
+  ]
+}

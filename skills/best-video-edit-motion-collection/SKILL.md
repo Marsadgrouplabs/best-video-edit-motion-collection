@@ -139,3 +139,6 @@ relative to the style folder. Styles run on the computer (Claude Code) only; in 
 ## 4) Delivery summary
 Show the final file, duration, how much silence was removed, number of scenes, final loudness, plus `.srt` and
 `.txt`. Last line: which components were used.
+
+## Video types by business category (`extras/video-types/`)
+A ready template for one kind of business or one kind of video. Read `extras/video-types/README.md` first: it lists the types, says when to open each one, and how to add a new category (for example a law firm). Types here today: dental treatment-journey reel (`dental-treatment-journey/JOURNEY.md`) and the dental styles catalog (`dental-styles/STYLES.md`). **For any dental video request open `extras/video-types/dental-styles/STYLES.md` first**: look at the photos the user has, propose 2-3 styles with their Instagram example link and the split between what an AI tool makes and what we make in the edit, wait for the pick, then build it.

@@ -28,6 +28,7 @@ The collection bundles other skills and tools. When you ask Claude Code to insta
 | Sound | CC0 sound kit · Openverse search · real-sfx (Clipwing) · earshot (Leon Lin) |
 | Captions | Creative Arabic and English reel captions around and behind the speaker: neon, glass, calligraphy, words on the wall (by Dr. Nardeen Saleeb) |
 | Voice | Language and dialect dubbing in the speaker's voice (ElevenLabs, paid) |
+| Video types | Dental video styles: 10 reel styles, each with an Instagram example and the split between what an AI tool makes and what is made in the edit |
 
 New tools and workflows are added as new parts over time, each credited to its author in `NOTICE.md`.
 
