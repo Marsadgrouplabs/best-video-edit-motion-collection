@@ -83,7 +83,7 @@ Reply in the user's language and dialect. Example links are public Instagram ree
 **Examples:** https://www.instagram.com/reels/DfrWUyfglBL/ (R5) · https://www.instagram.com/reels/Df5WavHSUkJ/ (R3, face fixed, 3D objects fly in)
 **AI makes:** one keyframe per step, then a start/end clip per step (4-6 s).
 **We make:** clean-up, edit on the beat, caption cards, sound, QA, end card.
-**Needs:** real before / prepared / after photos, list of steps, brand, consent. **Build:** `../dental-treatment-journey/JOURNEY.md`.
+**Needs:** real before / prepared / after photos, list of steps, brand, consent. **Build:** `../dental-treatment-journey/JOURNEY.md`: read its "Before you build: four checks" first (reference parity table, ask about the face when the photos show only the mouth, every step is a moving clip, what AI may complete). A pan/zoom slideshow of stills is not S6.
 
 ## S7. One-shot AI concept ad (15-20 s, example mode)
 **Looks like:** one continuous camera move through the whole procedure (scan, shade, prep, veneers, curing light, mirror reaction).

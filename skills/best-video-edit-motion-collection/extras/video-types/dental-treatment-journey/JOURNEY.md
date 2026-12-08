@@ -17,9 +17,39 @@ Studied references (R1-R15) are in `references/`; start with `references/README.
 - **Real case**: real photos of a real patient. All rules below apply as written.
 - **Example (illustration)**: no real photos, or a concept ad (style S7/S8). Start from a licensed/stock image or an AI image and edit it. Label the whole video "illustration / AI", make no result claim, name no patient, never mix these frames with a real case.
 
+## Before you build: four checks (stop and ask the user if any one fails)
+Added after a case where only two intraoral photos were sent and the first cut came out as a slideshow (still photos with pan and zoom, no face, nothing moving), which is NOT this style.
+
+### Check 1. Reference parity table (do this first, show it to the user)
+Open the card of the reference the user picked (for S6: `references/R5_full_arch_3d_scan_journey.md`, also `R3_face_fixed_3d_objects_in.md`) and read its "What it does" table. Write a short table with one row per element of the reference and, next to each, **will do** or **will skip + why**. The elements of the S6 reference are:
+| Element | Default |
+|---|---|
+| Patient face, camera fixed, never moves | will do (see Check 2 if there is no face photo) |
+| 3D scan / CAD model of the arch floats in and settles over the mouth | will do |
+| One moving clip per step (tool works inside the mouth; start frame + end frame) | will do (see Check 3) |
+| Macro before/after with thin outlines traced around the teeth | will do when a same-angle pair exists |
+| Ruler / measurement chart | optional |
+| End card with logo, phone, address, website | will do |
+Every "skip" needs the user's yes **before** building. Never decide a skip yourself to save time, credits or effort.
+
+### Check 2. Mouth-only photos (no face): ask, do not skip the face and do not decide alone
+If the photos show only the mouth, teeth or one jaw, stop and ask **one** question in the user's language: the reference has a patient face, so which face do we use?
+- **A. The real patient's face.** Only if the clinic sends a real face photo of that patient and has consent for it. The real mouth photo is placed on that face **unchanged**; the AI may only blend the edges or extend the background. Without a real face photo this option is not available: a face the AI draws around a mouth photo is not the patient's face (that is option B).
+- **B. An imagined person's face** (AI-made, nobody real). Use it when there is no consent or the patient declines. The real mouth photo still goes in unchanged. The video says "illustrated" for the AI parts, names no patient and claims no result for a person.
+- **C. No face at all** (mouth only). Allowed only if the user says so, as a conscious change from the reference.
+In A and B the teeth/jaw are never redrawn: keep the real pixels, and compare the final frame with the source (edge overlay) before showing it. After the answer, continue with the pipeline below with that face (keyframes are made on the face, then clips).
+
+### Check 3. Motion: every step must move
+Each treatment step is a **moving clip** (image-to-video with start frame and end frame, stage 3 below) showing the tool or object working. Pan, zoom or a still photo is **not** a step. If no video tool is available or credits are missing, say exactly which step lacks a clip and ask the user how to proceed (wait, other tool, or accept stills for that step). Do not replace clips with code motion on your own and do not tell the user that video "is not necessary".
+- Intraoral-only cases (lower arch, tongue-side wire, scaling): keep the same logic, with the tool entering and working (scaler, polishing cup) and a scan/model overlay where it fits.
+
+### Check 4. Minimum inputs and what the AI completes
+Needed from the client: at least one real "before" and one real "after" of the same teeth. Everything else may be completed by AI **if labelled "illustrated"**: the face (Check 2), the in-between step frames and clips, 3D scan/model overlays. Real photos stay real (restored for quality only, see stage 1) and are shown as "Real patient photos". Say in one message which parts will be AI before generating anything.
+
 ## Honesty rules (medical advertising: check the local advertising rules)
 - The real "after" photo is never retouched to look better. Teeth that were not treated stay as they are.
-- If the photos show only the mouth, do not invent a full face. If an AI face is used, crop nose-to-chin so no fake identity appears.
+- If the photos show only the mouth, do not decide about the face yourself: ask using Check 2. An AI face is used only after that answer, is labelled "illustrated", and can be cropped nose-to-chin if the client wants no full identity on screen.
+- Photo restoration (stage 1) is quality only: use strict "restoration, not redrawing" instructions (same edges, no invented texture, no gloss), keep the soft photographic look, and measure edge match with the source. If it looks AI-made, redo with stricter text before showing.
 - AI-made steps are labelled "illustrated" in the on-screen text or caption. Real photos are labelled "real patient photos".
 - No promises ("painless", "guaranteed"). No named result for a named person without consent.
 - Instagram: switch on the AI-info label for posts that contain AI-generated footage.
@@ -27,7 +57,7 @@ Studied references (R1-R15) are in `references/`; start with `references/README.
 ## Pipeline (each stage ends with a review gate: show it and wait for yes)
 1. **Fix the real photos** (no tooth changes): rotate, crop, colour/exposure, remove text, name and date overlays. Show them.
 2. **Keyframes**: one frame per step in the same framing (any image model; we usually use Codex image generation, then a chat image tool such as ChatGPT). Write the prompt for frames without text. Check teeth against the real photos before showing. Show all frames, then STOP.
-3. **Clips**: image-to-video with start frame and end frame per step (any start/end-frame model: Google Flow in our project; Kling and Higgsfield in the studied reels). Negative prompt: "warping teeth, extra teeth, melting anatomy, flicker". Clip length 4-6 s. Show clips, then STOP.
+3. **Clips** (required, see Check 3; never replace with pan/zoom): image-to-video with start frame and end frame per step (any start/end-frame model: Google Flow in our project; Kling and Higgsfield in the studied reels). Negative prompt: "warping teeth, extra teeth, melting anatomy, flicker". Clip length 4-6 s. Show clips, then STOP.
 4. **Clean-up**: remove artefacts that AI added (for example white frost on a cheek retractor) with `scripts/clean_retractor.py`: a clean "plate" from the image model, then a per-frame composite that keeps gloves and tools on top.
 5. **Edit**: copy `scripts/` into `<project>/edit/`, fill `theme.json` (copy of `theme.example.json`) and a timeline JSON (copy of `timeline.example.json`), run `python edit/render.py --timeline edit/timeline_B.json --preview` for a quick look, then without `--preview`.
 6. **QA**: `python edit/qa.py --video <file>`; check the numbers below, give the contact sheet to the user.

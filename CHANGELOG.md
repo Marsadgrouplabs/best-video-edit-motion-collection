@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.2.1
+
+- Treatment-journey reel: four checks before building (reference parity table, ask which face to use when the photos show only the mouth, every step is a moving clip, what AI may complete) and stricter photo restoration.
+- Face option A needs a real face photo of the patient with consent.
+
 ## v2.2.0
 
 - New part **dental video styles** (`video-types-dental`, `extras/video-types/`): a catalog of 10 dental reel styles (S1-S10). Each style has an Instagram example link, what an AI tool makes and what is made in the edit, plus a chooser by inputs and by treatment, mixes of styles, and an example answer.
